@@ -1,0 +1,28 @@
+# macOS cruft
+.DS_Store
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+bakeoff/.venv/
+Binance Downloader/.venv/
+
+# Bakeoff outputs
+bakeoff/results/
+bakeoff/.pytest_cache/
+bakeoff/.ipynb_checkpoints/
+bakeoff/data/*.parquet
+bakeoff/data/*.pkl
+bakeoff/data/*.npy
+# keep the sample data, ignore other CSVs
+bakeoff/data/*.csv
+!bakeoff/data/sample_prices.csv
+
+# Binance Downloader outputs
+Binance Downloader/data/
+Binance Downloader/.pytest_cache/
+Binance Downloader/.ipynb_checkpoints/

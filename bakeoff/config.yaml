@@ -1,0 +1,37 @@
+seed: 42
+
+trigger:
+  d_pct: 1.0
+  ref: "prev_close"
+
+barriers:
+  pairs:
+    - [0.8, 1.0]
+    - [1.0, 1.5]
+    - [1.2, 2.0]
+
+trade:
+  cost_bps: 16
+  horizon_bars: 60
+  lookback_bars: 240
+  min_spacing_bars: 30
+
+cv:
+  n_splits: 5
+  embargo_bars: 120
+
+model:
+  lgbm:
+    n_estimators: 400
+    max_depth: -1
+    learning_rate: 0.05
+    subsample: 0.8
+    colsample_bytree: 0.8
+  transformer:
+    d_model: 64
+    nhead: 4
+    num_layers: 2
+    dropout: 0.1
+    lr: 1e-3
+    epochs: 8
+    batch_size: 128
